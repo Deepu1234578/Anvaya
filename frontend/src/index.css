@@ -211,3 +211,217 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+.india-state-label {
+  background: transparent;
+  border: none;
+}
+
+.india-state-label div {
+  width: 130px;
+  color: #e0f2fe;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.4px;
+  text-shadow:
+    1px 1px 3px #020617,
+    -1px -1px 3px #020617,
+    1px -1px 3px #020617,
+    -1px 1px 3px #020617;
+  pointer-events: none;
+}
+
+
+/* ANVAYA: dark India-only GIS canvas (no global basemap tiles) */
+.india-only-map,
+.india-only-map .leaflet-container {
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(8, 47, 73, 0.55) 0%, rgba(5, 16, 29, 0.96) 68%),
+    linear-gradient(135deg, #071827 0%, #050b14 55%, #081421 100%);
+}
+
+/* State names */
+.anvaya-state-label-icon {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.anvaya-state-label-text {
+  display: inline-block;
+  width: 160px;
+  color: #e0f7ff;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.35px;
+  text-align: center;
+  white-space: nowrap;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 4px #020617,
+    0 1px 2px #020617,
+    1px 0 2px #020617,
+    -1px 0 2px #020617,
+    0 -1px 2px #020617;
+  pointer-events: none;
+}
+
+/* ANVAYA: dark India-only GIS canvas (no global basemap tiles) */
+.india-only-map,
+.india-only-map .leaflet-container {
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(8, 47, 73, 0.55) 0%, rgba(5, 16, 29, 0.96) 68%),
+    linear-gradient(135deg, #071827 0%, #050b14 55%, #081421 100%);
+}
+
+/* State names */
+.anvaya-state-label-icon {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.anvaya-state-label-text {
+  display: inline-block;
+  width: 160px;
+  color: #e0f7ff;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.35px;
+  text-align: center;
+  white-space: nowrap;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 4px #020617,
+    0 1px 2px #020617,
+    1px 0 2px #020617,
+    -1px 0 2px #020617,
+    0 -1px 2px #020617;
+  pointer-events: none;
+}
+
+/* ANVAYA dashboard map: dark frame around the OSM basemap */
+.anvaya-dashboard-map,
+.anvaya-dashboard-map .leaflet-container {
+  background: #07111c;
+}
+
+.anvaya-dashboard-map .leaflet-control-zoom a {
+  background: #0b141d;
+  color: #e2f7ff;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.anvaya-dashboard-map .leaflet-control-zoom a:hover {
+  background: #123044;
+  color: #67e8f9;
+}
+
+.anvaya-dashboard-map .leaflet-control-attribution {
+  background: rgba(5, 8, 13, 0.82);
+  color: #94a3b8;
+}
+
+.anvaya-dashboard-map .leaflet-control-attribution a {
+  color: #67e8f9;
+}
+
+
+/* ANVAYA dashboard: India-only map canvas (no global OSM tile layer) */
+.anvaya-india-only-map,
+.anvaya-india-only-map.leaflet-container {
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(8, 47, 73, 0.38) 0%, rgba(5, 16, 29, 0.94) 72%),
+    linear-gradient(135deg, #071827 0%, #050b14 55%, #081421 100%);
+}
+
+.anvaya-india-only-map .leaflet-control-zoom a {
+  background: #0b141d;
+  color: #e2f7ff;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.anvaya-india-only-map .leaflet-control-zoom a:hover {
+  background: #123044;
+  color: #67e8f9;
+}
+
+.anvaya-india-only-map .leaflet-control-attribution {
+  display: none;
+}
+
+/* State labels used by IndiaStateLabels.tsx */
+.anvaya-state-label-icon {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.anvaya-state-label-text {
+  display: inline-block;
+  width: 160px;
+  color: #e0f7ff;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.35px;
+  text-align: center;
+  white-space: nowrap;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 4px #020617,
+    0 1px 2px #020617,
+    1px 0 2px #020617,
+    -1px 0 2px #020617,
+    0 -1px 2px #020617;
+  pointer-events: none;
+}
+
+
+/* Shared ANVAYA India-only map canvas: no world raster tiles */
+.anvaya-india-map,
+.anvaya-india-map.leaflet-container {
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(8, 47, 73, 0.38) 0%, rgba(5, 16, 29, 0.94) 72%),
+    linear-gradient(135deg, #071827 0%, #050b14 55%, #081421 100%);
+}
+
+.anvaya-india-map .leaflet-control-zoom a {
+  background: #0b141d;
+  color: #e2f7ff;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.anvaya-india-map .leaflet-control-zoom a:hover {
+  background: #123044;
+  color: #67e8f9;
+}
+
+.anvaya-india-map .leaflet-control-attribution {
+  display: none;
+}
+
+.anvaya-state-label-icon {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.anvaya-state-label-text {
+  display: inline-block;
+  width: 150px;
+  color: #e0f7ff;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.25px;
+  text-align: center;
+  white-space: nowrap;
+  text-transform: uppercase;
+  text-shadow: 0 0 4px #020617, 0 1px 2px #020617, 1px 0 2px #020617, -1px 0 2px #020617, 0 -1px 2px #020617;
+  pointer-events: none;
+}
