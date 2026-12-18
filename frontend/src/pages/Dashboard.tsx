@@ -454,35 +454,32 @@ function Dashboard() {
                         fillOpacity: 0.08,
                       })}
                       onEachFeature={(feature, layer) => {
-                        const district =
-                          feature.properties?.district || "District";
+                        const district = feature.properties?.district || "District";
 
                         layer.bindTooltip(String(district), {
                           sticky: true,
                           direction: "auto",
                         });
 
-                        layer.on({
-                          mouseover: () => {
-                            if ("setStyle" in layer) {
+                        if (layer instanceof L.Path) {
+                          layer.on({
+                            mouseover: () => {
                               layer.setStyle({
                                 weight: 2,
                                 color: "#67e8f9",
                                 fillOpacity: 0.2,
                               });
-                            }
-                          },
+                            },
 
-                          mouseout: () => {
-                            if ("setStyle" in layer) {
+                            mouseout: () => {
                               layer.setStyle({
                                 weight: 0.8,
                                 color: "#38bdf8",
                                 fillOpacity: 0.08,
                               });
-                            }
-                          },
-                        });
+                            },
+                          });
+                        }
                       }}
                     />
 

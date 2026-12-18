@@ -10,9 +10,7 @@ import {
 import L from "leaflet";
 import type { LatLngBounds } from "leaflet";
 
-import IndiaStateLabels, {
-  INDIA_BOUNDS,
-} from "../components/maps/IndiaStateLabels";
+import { INDIA_BOUNDS } from "../components/maps/IndiaStateLabels";
 
 import type {
   RoadFeatureCollection,

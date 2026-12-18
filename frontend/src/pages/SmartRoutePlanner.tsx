@@ -313,15 +313,6 @@ export default function SmartRoutePlanner() {
     }
   };
 
-  const selectedStateName = (code: string) =>
-    states.find((item) => item.code === code)?.name || "";
-
-  const selectedDistrictName = (code: string) =>
-    districts.find((item) => item.code === code)?.name || "";
-
-  const selectedCityName = (code: string) =>
-    cities.find((item) => item.code === code)?.name || "";
-
   const mapCenter: [number, number] = [
     (selectionMode === "destination"
       ? destinationCenter?.lat
